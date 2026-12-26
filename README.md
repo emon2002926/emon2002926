@@ -1,89 +1,34 @@
-<h2 align="center">Hi 👋, I'm Iman Emon</h2>
-<h4 align="center">Flutter Developer | Full-Stack (Flutter & Django)</h4>
+# Hi, I'm Iman Emon
 
----
+**Flutter & Android Developer | Flutter, Dart, Kotlin | Android & iOS**
 
-## 🚀 About Me
-- 💼 Software Developer with **3+ years of experience** building cross-platform apps and scalable backends
-- 📱 Built, maintained, and launched **production apps (Android & iOS)** with thousands of active users
-- 🧠 Strong in **Clean Architecture, BLoC, MVVM, and RESTful API development**
-- 🔥 Experience with **Flutter, Django, Python, Firebase, and AI integrations (Image Recognition)**
-- ⚡ Passionate about engineering **high-performance, full-stack mobile applications**
+I'm a mobile developer based in Dhaka, Bangladesh, with 3 years of experience building, testing, and releasing cross-platform mobile applications. I focus on maintainable architecture, responsive UI, reliable API integrations, local data persistence, and native Android integrations.
 
----
+## Published apps
 
-## 📱 Featured Projects
+| Project | What I worked on | App links |
+|---|---|---|
+| **Skin Seek** | Flutter development, photo and barcode scanning, AI-powered ingredient analysis, product compatibility checks, subscriptions, and release management. | [Google Play](https://play.google.com/store/apps/details?id=com.stefansmall.skinseek) · [App Store](https://apps.apple.com/gb/app/skin-seek-skincare-scanner/id6799069683) |
+| **NiyogJatra** | Android competitive-exam preparation app built with Flutter/Dart and Kotlin, with MCQ practice, timed tests, and progress tracking. | [Google Play](https://play.google.com/store/apps/details?id=com.imanemon.bcs.cracker) |
+| **Kalo AI** | AI-powered calorie tracking with OpenAI/Gemini integration for food-photo recognition, Flutter architecture, authentication and in-app purchases. | [Google Play (1K+ downloads)](https://play.google.com/store/apps/details?id=com.kaloai.app) · [App Store](https://apps.apple.com/us/app/kalo-ai-asian-calorie-tracker/id6763285874) |
 
-### 🔹 Kalo AI: Asian Calorie Tracker
-- 🚀 **1,000+ Downloads** on Google Play
-- 🤖 **AI-powered** food image recognition and advanced nutritional analysis
-- 💳 Integrated secure authentication, In-App Purchases, and Firebase Cloud Messaging
-- ⚙️ Built with **Flutter, Clean Architecture, BLoC, and Riverpod**
+## Selected public code samples
 
-🔗 Play Store: https://play.google.com/store/apps/details?id=com.kaloai.app&pcampaignid=web_share
-🍎 App Store: https://apps.apple.com/us/app/kalo-ai-asian-calorie-tracker/id6763285874
+- [Expense Tracker](https://github.com/emon2002926/expense_tracker) — Flutter project with BLoC, Firebase Authentication, charting libraries, and a separate expense repository package.
+- [TaskManager](https://github.com/emon2002926/TaskManager) — Native Kotlin Android task-management sample using MVVM and Room.
+- [Sensor Fusion](https://github.com/emon2002926/sensor_fusion) — Flutter sample exploring Bluetooth, compass, and device-sensor packages.
 
----
+## Technical skills
 
-### 🔹 BCS Pro - Exam Preparation App
-- 🚀 **1,000+ Downloads** on Google Play
-- ✅ Detailed **exam & scoring system** with offline-first capabilities
-- ⚙️ Frontend: **Native Android (Kotlin)** built with **MVVM + Room DB + Dagger-Hilt**
-- 🗄️ Backend: Engineered robust services using **Django** for user profiles and performance tracking
+- **Mobile:** Flutter, Dart, Kotlin, Java, Android SDK, Platform Channels
+- **Architecture:** Clean Architecture, BLoC, Riverpod, GetX, MVVM, SOLID
+- **Integration:** REST APIs, Firebase, WebSockets, OpenAI, Gemini, mobile payment and subscription integrations
+- **Data:** SQLite, Hive, Room, Firestore, offline data persistence
+- **Delivery:** Git, GitHub Actions, unit and widget testing, Google Play Console, App Store Connect, TestFlight
 
-🔗 GitHub: https://github.com/emon2002926/Quize_App-MVVM-.git  
-📲 Play Store: https://play.google.com/store/apps/details?id=com.gdalamin.bcs_pro&pcampaignid=web_share  
+## Connect
 
+- [LinkedIn](https://www.linkedin.com/in/iman-emon-a6a01a160/)
+- [Email](mailto:imanemon796055@gmail.com)
 
----
-
-### 🔹 Bolt Scooters – City Exploration App
-- 📍 Full-featured geo-location based mobile app
-- 🗺️ GPS navigation (Google Maps), geofencing, and real-time chat
-- ⚙️ Frontend: **Flutter** utilizing **Clean Architecture + BLoC**
-- 🗄️ Backend: Architected with **Django** to support concurrent GPS tracking and secure OAuth APIs
-
-🔗 Google Play: https://play.google.com/store/apps/details?id=com.boltscootersllc.nestro
-
----
-
-### 🔹 Sports Prediction App
-- ⚽ Live football prediction & analytics platform
-- 📊 Real-time match tracking & API-driven data
-- ⚙️ Implemented robust API handling with fallback logic
-
-🔗 App Store (Alfabets24): https://apps.apple.com/us/app/alfabets24/id6757793164
-🔗 App Store (Bolt Tours): https://apps.apple.com/us/app/bolt-tours/id6755755312
-
----
-
-## 🛠 Tech Stack
-
-### 🚀 Mobile Development
-Flutter, Android SDK (Kotlin, Java)
-
-### 🗄️ Backend & Databases
-Django, Python, RESTful APIs, MySQL, SQLite, Room DB
-
-### 🧠 Architecture & State Management
-BLoC, Clean Architecture, MVVM, Riverpod, GetX
-
-### ☁️ Cloud & Services
-Firebase (Auth, Firestore, Cloud Messaging), Google Maps API, OAuth, AI Image APIs
-
-### 🧰 Tools
-Git, GitHub, Postman, Android Studio, VS Code
-
----
-
-## 📫 Connect With Me
-- 📧 imanemon796055@gmail.com  
-- 🔗 https://linkedin.com/in/iman-emon-a6a01a160  
-
----
-
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=emon2002926&show_icons=true" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=emon2002926&layout=compact" />
-</p>
+Open to Flutter, Android, and cross-platform mobile developer opportunities in Dhaka and remotely.
