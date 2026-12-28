@@ -15,7 +15,7 @@ I'm a mobile developer based in Dhaka, Bangladesh, with 3 years of experience bu
 ## Selected public code samples
 
 - [Expense Tracker](https://github.com/emon2002926/expense_tracker) — Flutter project with BLoC, Firebase Authentication, charting libraries, and a separate expense repository package.
-- [TaskManager](https://github.com/emon2002926/TaskManager) — Native Kotlin Android task-management sample using MVVM and Room.
+- [TaskManager](https://github.com/emon2002926/TaskManager) — Native Kotlin Android task manager with Room-backed storage, LiveData updates, and title search.
 - [Sensor Fusion](https://github.com/emon2002926/sensor_fusion) — Flutter sample exploring Bluetooth, compass, and device-sensor packages.
 
 ## Technical skills
